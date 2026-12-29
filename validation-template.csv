@@ -1,0 +1,4 @@
+case_id,scenario,input,expected_output,actual_output,status
+T01,Normal case,GET /summary,Summary for 5 customers,Summary for 5 customers with 32 invoices each,Pass
+T02,Missing or empty input,GET /customer,Error customer_code is required,Error customer_code is required,Pass
+T03,Constraint violation,GET /summary/Customer Code 99,Error Customer not found,Error Customer not found,Pass
